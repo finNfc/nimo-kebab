@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NiMo Kebab & Steak House — Authentic Kebabs, Premium Halal Steaks, Gourmet Burgers and Family Dining in Bali. 4.7★ rated restaurant with playground, bouncy castle, and affordable prices.">
+  <meta name="keywords" content="kebab, steak, Bali restaurant, halal food, family dining, gourmet burger, Mediterranean, NiMo">
+  <meta name="author" content="NiMo Kebab & Steak House">
+  <meta property="og:title" content="NiMo Kebab & Steak House — Premium Family Dining in Bali">
+  <meta property="og:description" content="Authentic Kebabs, Premium Halal Steaks & Family Dining Experience">
+  <meta property="og:type" content="restaurant">
+  <title>NiMo Kebab & Steak House — Premium Family Dining in Bali</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="loading">
+
+  <!-- ═══ PAGE LOADER ═══ -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-logo">Ni<span style="color:var(--color-gold)">Mo</span></div>
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- ═══ SCROLL PROGRESS BAR ═══ -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#" class="navbar__logo">
+        <div class="navbar__logo-icon">🔥</div>
+        <div class="navbar__logo-text">Ni<span>Mo</span></div>
+      </a>
+
+      <div class="navbar__links" id="navLinks">
+        <a href="#home" class="navbar__link active" data-section="home">Home</a>
+        <a href="#about" class="navbar__link" data-section="about">About</a>
+        <a href="#menu" class="navbar__link" data-section="menu">Menu</a>
+        <a href="#family" class="navbar__link" data-section="family">Family</a>
+        <a href="#reviews" class="navbar__link" data-section="reviews">Reviews</a>
+        <a href="#gallery" class="navbar__link" data-section="gallery">Gallery</a>
+        <a href="#contact" class="navbar__link" data-section="contact">Contact</a>
+      </div>
+
+      <a href="#reservation" class="btn btn--primary btn--sm navbar__cta">Reserve Table</a>
+
+      <button class="navbar__hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ MOBILE MENU ═══ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" class="mobile-menu__link" data-mobile-link>Home</a>
+    <a href="#about" class="mobile-menu__link" data-mobile-link>About</a>
+    <a href="#menu" class="mobile-menu__link" data-mobile-link>Menu</a>
+    <a href="#family" class="mobile-menu__link" data-mobile-link>Family</a>
+    <a href="#reviews" class="mobile-menu__link" data-mobile-link>Reviews</a>
+    <a href="#gallery" class="mobile-menu__link" data-mobile-link>Gallery</a>
+    <a href="#reservation" class="mobile-menu__link" data-mobile-link>Reservation</a>
+    <a href="#contact" class="mobile-menu__link" data-mobile-link>Contact</a>
+  </div>
+
+  <!-- ═══ 1. HERO SECTION ═══ -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <img src="images/hero/hero-bg.png" alt="Premium steak grilling at NiMo restaurant" class="parallax-bg" id="heroBg">
+    </div>
+    <div class="hero__overlay"></div>
+
+    <!-- Floating Decorative Elements -->
+    <div class="hero__float hero__float--1">🍖</div>
+    <div class="hero__float hero__float--2">🔥</div>
+    <div class="hero__float hero__float--3">🌿</div>
+
+    <div class="hero__content">
+      <div class="hero__badge">
+        <span>⭐</span>
+        <span>4.7 Star Rated Restaurant in Bali</span>
+      </div>
+      <h1 class="hero__title">
+        Authentic Kebabs, <span>Premium Steaks</span> & Family Dining Experience
+      </h1>
+      <p class="hero__subtitle">
+        Enjoy freshly prepared halal kebabs, juicy steaks, gourmet burgers and delicious family meals in a warm and welcoming atmosphere.
+      </p>
+      <div class="hero__buttons">
+        <a href="#menu" class="btn btn--primary btn--lg">View Menu</a>
+        <a href="#reservation" class="btn btn--outline btn--lg" style="color:#fff; border-color:rgba(255,255,255,0.4);">Reserve Table</a>
+      </div>
+    </div>
+
+    <!-- Floating Rating Badge -->
+    <div class="hero__rating">
+      <div class="hero__rating-stars">⭐⭐⭐⭐⭐</div>
+      <div class="hero__rating-score">4.7<span>/5</span></div>
+      <div class="hero__rating-label">Customer Rating</div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="hero__scroll" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+      <span>Scroll Down</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ═══ 2. WHY CHOOSE US ═══ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <div class="section-subtitle">Why Choose Us</div>
+        <h2 class="section-title">What Makes NiMo Special</h2>
+        <div class="gold-line"></div>
+        <p class="section-description">We combine premium quality ingredients with warm hospitality to create an unforgettable dining experience for the whole family.</p>
+      </div>
+
+      <div class="features__grid stagger" id="featuresGrid">
+        <!-- Card 1 -->
+        <div class="feature-card">
+          <div class="feature-card__icon">🥩</div>
+          <h3 class="feature-card__title">Premium Halal Ingredients</h3>
+          <p class="feature-card__text">Fresh, quality halal-certified ingredients sourced daily for every single meal.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="feature-card">
+          <div class="feature-card__icon">👨‍👩‍👧‍👦</div>
+          <h3 class="feature-card__title">Family Friendly</h3>
+          <p class="feature-card__text">Kids playground and bouncy castle to keep the little ones entertained.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="feature-card">
+          <div class="feature-card__icon">👨‍🍳</div>
+          <h3 class="feature-card__title">Freshly Prepared</h3>
+          <p class="feature-card__text">Every dish is made fresh to order — never frozen, always delicious.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="feature-card">
+          <div class="feature-card__icon">💰</div>
+          <h3 class="feature-card__title">Affordable Pricing</h3>
+          <p class="feature-card__text">Great food starting from IDR 25,000 without the premium price tag.</p>
+        </div>
+        <!-- Card 5 -->
+        <div class="feature-card">
+          <div class="feature-card__icon">😊</div>
+          <h3 class="feature-card__title">Friendly Service</h3>
+          <p class="feature-card__text">Warm hospitality and attentive staff that make you feel at home.</p>
+        </div>
+        <!-- Card 6 -->
+        <div class="feature-card">
+          <div class="feature-card__icon">🍽️</div>
+          <h3 class="feature-card__title">Large Portions</h3>
+          <p class="feature-card__text">Generous servings that leave our customers satisfied and coming back.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ 3. POPULAR MENU ═══ -->
+  <section class="section section--beige" id="menu">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <div class="section-subtitle">Our Menu</div>
+        <h2 class="section-title">Popular Dishes</h2>
+        <div class="gold-line"></div>
+        <p class="section-description">From sizzling steaks to authentic kebabs — explore our most loved dishes crafted with passion.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal reveal-up" id="menuTabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="steaks">Steaks</button>
+        <button class="filter-tab" data-filter="kebabs">Kebabs</button>
+        <button class="filter-tab" data-filter="burgers">Burgers</button>
+        <button class="filter-tab" data-filter="pasta">Pasta</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu__grid stagger" id="menuGrid">
+        <!-- STEAKS -->
+        <div class="menu-card" data-category="steaks">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/beef-steak.png" alt="200g Beef Steak" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--gold menu-card__category-badge">Steak</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">200g Beef Steak</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 120,000</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="steaks">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/beef-steak.png" alt="200g Beef Fillet" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--gold menu-card__category-badge">Steak</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">200g Beef Fillet</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 120,000</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="steaks">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/spareribs.png" alt="350g Spareribs" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--gold menu-card__category-badge">Steak</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">350g Spareribs</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 125,000</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="steaks">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/lamb-shank.png" alt="500g Lamb Shank" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--gold menu-card__category-badge">Steak</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">500g Lamb Shank</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 210,000</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KEBABS -->
+        <div class="menu-card" data-category="kebabs">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/chicken-kebab.png" alt="Chicken Kebab" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--olive menu-card__category-badge">Kebab</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Chicken Kebab</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 55,000</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="kebabs">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/chicken-kebab.png" alt="Lamb & Beef Kebab" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--olive menu-card__category-badge">Kebab</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Lamb & Beef Kebab</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 55,000</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="kebabs">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/chicken-kebab.png" alt="Kebab Plate Lamb" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--olive menu-card__category-badge">Kebab</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Kebab Plate Lamb</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 75,000</span>
+              <div class="stars">★★★★☆</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="kebabs">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/chicken-kebab.png" alt="Veggie Kebab" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--olive menu-card__category-badge">Kebab</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Veggie Kebab</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 55,000</span>
+              <div class="stars">★★★★☆</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BURGERS -->
+        <div class="menu-card" data-category="burgers">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/beef-burger.png" alt="Beef Burger" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--gold menu-card__category-badge">Burger</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Beef Burger</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 65,000</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="burgers">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/beef-burger.png" alt="Chicken Burger" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--gold menu-card__category-badge">Burger</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Chicken Burger</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 55,000</span>
+              <div class="stars">★★★★☆</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="burgers">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/beef-burger.png" alt="Lamb Gourmet Burger" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--gold menu-card__category-badge">Burger</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Lamb Gourmet Burger</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 65,000</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="burgers">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/beef-burger.png" alt="NiMo Hamburger" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--gold menu-card__category-badge">Burger</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">NiMo Hamburger</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 50,000</span>
+              <div class="stars">★★★★☆</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="burgers">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/beef-burger.png" alt="Kids Beef Burger" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--gold menu-card__category-badge">Burger</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Kids Beef Burger</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 35,000</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASTA -->
+        <div class="menu-card" data-category="pasta">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/pasta-carbonara.png" alt="Pasta Bolognese" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--olive menu-card__category-badge">Pasta</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Pasta Bolognese</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 70,000</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pasta">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/pasta-carbonara.png" alt="Pasta Carbonara" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--olive menu-card__category-badge">Pasta</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Pasta Carbonara</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 60,000</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pasta">
+          <div class="menu-card__image-wrapper">
+            <img src="images/food/pasta-carbonara.png" alt="Vegetarian Bolognese" class="menu-card__image" loading="lazy">
+            <button class="fav-btn" aria-label="Add to favorites">♡</button>
+            <span class="badge badge--olive menu-card__category-badge">Pasta</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Vegetarian Bolognese</h3>
+            <div class="menu-card__footer">
+              <span class="price">IDR 60,000</span>
+              <div class="stars">★★★★☆</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ 4. FAMILY EXPERIENCE ═══ -->
+  <section class="section" id="family">
+    <div class="container">
+      <div class="family__wrapper">
+        <div class="family__content reveal reveal-left">
+          <div class="section-subtitle" style="justify-content:flex-start;">Family Experience</div>
+          <h2 class="family__title">The Perfect Place for Family Gatherings</h2>
+          <div class="gold-line" style="margin-left:0;"></div>
+          <p class="family__text">
+            NiMo Kebab & Steak House is designed with families in mind. While you enjoy your meal, your children can have the time of their lives at our dedicated play area.
+          </p>
+          <div class="family__features">
+            <div class="family__feature">
+              <div class="family__feature-icon">🎠</div>
+              <span class="family__feature-text">Kids Playground</span>
+            </div>
+            <div class="family__feature">
+              <div class="family__feature-icon">🏰</div>
+              <span class="family__feature-text">Bouncy Castle</span>
+            </div>
+            <div class="family__feature">
+              <div class="family__feature-icon">🪑</div>
+              <span class="family__feature-text">Comfortable Family Seating</span>
+            </div>
+            <div class="family__feature">
+              <div class="family__feature-icon">🧒</div>
+              <span class="family__feature-text">Special Kids Menu</span>
+            </div>
+          </div>
+        </div>
+        <div class="family__gallery reveal reveal-right">
+          <div class="family__gallery-item">
+            <img src="images/food/beef-steak.png" alt="Family dining at NiMo" loading="lazy">
+          </div>
+          <div class="family__gallery-item">
+            <img src="images/food/chicken-kebab.png" alt="Kids playground" loading="lazy">
+          </div>
+          <div class="family__gallery-item">
+            <img src="images/food/beef-burger.png" alt="Family seating area" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ 5. CUSTOMER REVIEWS ═══ -->
+  <section class="section section--dark" id="reviews">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <div class="section-subtitle">Testimonials</div>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="gold-line"></div>
+      </div>
+
+      <!-- Rating Stats -->
+      <div class="reviews__stats reveal reveal-up">
+        <div class="reviews__score">
+          <div class="reviews__score-number" data-counter="4.7">0</div>
+          <div class="reviews__score-stars">⭐⭐⭐⭐⭐</div>
+          <div class="reviews__score-label">Based on 500+ reviews</div>
+        </div>
+        <div class="reviews__bars">
+          <div class="reviews__bar">
+            <span>5★</span>
+            <div class="reviews__bar-track"><div class="reviews__bar-fill" data-width="78"></div></div>
+            <span>78%</span>
+          </div>
+          <div class="reviews__bar">
+            <span>4★</span>
+            <div class="reviews__bar-track"><div class="reviews__bar-fill" data-width="15"></div></div>
+            <span>15%</span>
+          </div>
+          <div class="reviews__bar">
+            <span>3★</span>
+            <div class="reviews__bar-track"><div class="reviews__bar-fill" data-width="5"></div></div>
+            <span>5%</span>
+          </div>
+          <div class="reviews__bar">
+            <span>2★</span>
+            <div class="reviews__bar-track"><div class="reviews__bar-fill" data-width="1"></div></div>
+            <span>1%</span>
+          </div>
+          <div class="reviews__bar">
+            <span>1★</span>
+            <div class="reviews__bar-track"><div class="reviews__bar-fill" data-width="1"></div></div>
+            <span>1%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review Slider -->
+      <div class="reviews__slider" id="reviewSlider">
+        <div class="reviews__track" id="reviewTrack">
+          <!-- Review 1 -->
+          <div class="review-card">
+            <div class="review-card__quote">"</div>
+            <p class="review-card__text">A very pleasant place with good and affordable food combined with nice service. The atmosphere is cozy and perfect for family dinner. Will definitely come back!</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">S</div>
+              <div>
+                <div class="review-card__name">Sarah M.</div>
+                <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+          </div>
+          <!-- Review 2 -->
+          <div class="review-card">
+            <div class="review-card__quote">"</div>
+            <p class="review-card__text">Earlier this year I ordered their cheese burger, and oh my it tasted amazing. The patty was juicy, the bun was perfectly toasted. Best burger I've had in Bali!</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">J</div>
+              <div>
+                <div class="review-card__name">James K.</div>
+                <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+          </div>
+          <!-- Review 3 -->
+          <div class="review-card">
+            <div class="review-card__quote">"</div>
+            <p class="review-card__text">Great playground for kids there, with bouncy castle and yummy soft ice-cream. My children love coming here. The kebabs are authentic and absolutely delicious!</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">L</div>
+              <div>
+                <div class="review-card__name">Lisa W.</div>
+                <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+          </div>
+          <!-- Review 4 -->
+          <div class="review-card">
+            <div class="review-card__quote">"</div>
+            <p class="review-card__text">The lamb shank was fall-off-the-bone tender, and the portion size is incredibly generous. Excellent value for money. Our new favorite restaurant!</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">R</div>
+              <div>
+                <div class="review-card__name">Rizal A.</div>
+                <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+          </div>
+          <!-- Review 5 -->
+          <div class="review-card">
+            <div class="review-card__quote">"</div>
+            <p class="review-card__text">We visit NiMo every weekend now. The kids enjoy the playground, and we love the steak. The service is always warm and friendly. Highly recommended!</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">D</div>
+              <div>
+                <div class="review-card__name">Diana P.</div>
+                <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+          </div>
+          <!-- Review 6 -->
+          <div class="review-card">
+            <div class="review-card__quote">"</div>
+            <p class="review-card__text">The pasta carbonara here is creamy perfection. Such a hidden gem! Prices are very reasonable for the quality and portion size you get. Absolutely worth a visit.</p>
+            <div class="review-card__author">
+              <div class="review-card__avatar">M</div>
+              <div>
+                <div class="review-card__name">Michael T.</div>
+                <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="reviews__controls">
+        <button class="reviews__arrow" id="reviewPrev" aria-label="Previous review">◀</button>
+        <div class="reviews__dots" id="reviewDots"></div>
+        <button class="reviews__arrow" id="reviewNext" aria-label="Next review">▶</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ 6. CHEF RECOMMENDATION ═══ -->
+  <section class="section section--dark" id="chef" style="background: var(--color-dark-soft);">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <div class="section-subtitle">Chef's Selection</div>
+        <h2 class="section-title">Chef's Recommendation</h2>
+        <div class="gold-line"></div>
+        <p class="section-description">Hand-picked dishes our chef recommends for the ultimate dining experience.</p>
+      </div>
+
+      <div class="chef__wrapper reveal reveal-up">
+        <div class="chef__spotlight">
+          <div class="chef__image">
+            <img src="images/hero/hero-bg.png" alt="Head Chef at NiMo" loading="lazy">
+            <div class="chef__image-overlay">
+              <div class="chef__name">NiMo Kitchen</div>
+              <div class="chef__role">Our Expert Culinary Team</div>
+            </div>
+          </div>
+        </div>
+        <div class="chef__dishes stagger">
+          <div class="chef-dish-card">
+            <div class="chef-dish-card__image">
+              <img src="images/food/beef-steak.png" alt="Beef Steak" loading="lazy">
+              <div class="chef-dish-card__ribbon">Chef's Pick</div>
+            </div>
+            <div class="chef-dish-card__body">
+              <h3 class="chef-dish-card__name">Beef Steak</h3>
+              <p class="chef-dish-card__desc">Premium 200g cut, grilled to perfection with our signature seasoning.</p>
+              <span class="price">IDR 120,000</span>
+            </div>
+          </div>
+          <div class="chef-dish-card">
+            <div class="chef-dish-card__image">
+              <img src="images/food/lamb-shank.png" alt="Lamb Shank" loading="lazy">
+              <div class="chef-dish-card__ribbon">Chef's Pick</div>
+            </div>
+            <div class="chef-dish-card__body">
+              <h3 class="chef-dish-card__name">Lamb Shank</h3>
+              <p class="chef-dish-card__desc">500g slow-cooked, fall-off-the-bone tender with rich gravy.</p>
+              <span class="price">IDR 210,000</span>
+            </div>
+          </div>
+          <div class="chef-dish-card">
+            <div class="chef-dish-card__image">
+              <img src="images/food/beef-burger.png" alt="Lamb Gourmet Burger" loading="lazy">
+              <div class="chef-dish-card__ribbon">Chef's Pick</div>
+            </div>
+            <div class="chef-dish-card__body">
+              <h3 class="chef-dish-card__name">Lamb Gourmet Burger</h3>
+              <p class="chef-dish-card__desc">Hand-pressed lamb patty with gourmet toppings on brioche bun.</p>
+              <span class="price">IDR 65,000</span>
+            </div>
+          </div>
+          <div class="chef-dish-card">
+            <div class="chef-dish-card__image">
+              <img src="images/food/chicken-kebab.png" alt="Chicken Kebab" loading="lazy">
+              <div class="chef-dish-card__ribbon">Chef's Pick</div>
+            </div>
+            <div class="chef-dish-card__body">
+              <h3 class="chef-dish-card__name">Chicken Kebab</h3>
+              <p class="chef-dish-card__desc">Authentic Mediterranean-style kebab with fresh salad and hummus.</p>
+              <span class="price">IDR 55,000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ 7. INTERACTIVE GALLERY ═══ -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <div class="section-subtitle">Gallery</div>
+        <h2 class="section-title">A Glimpse Inside NiMo</h2>
+        <div class="gold-line"></div>
+      </div>
+
+      <!-- Gallery Filters -->
+      <div class="filter-tabs reveal reveal-up" id="galleryTabs">
+        <button class="filter-tab active" data-gfilter="all">All</button>
+        <button class="filter-tab" data-gfilter="food">Food</button>
+        <button class="filter-tab" data-gfilter="interior">Interior</button>
+        <button class="filter-tab" data-gfilter="family">Family</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery__grid stagger" id="galleryGrid">
+        <div class="gallery__item" data-gcategory="food" data-caption="Signature Beef Steak">
+          <img src="images/food/beef-steak.png" alt="Beef Steak" loading="lazy">
+          <div class="gallery__item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery__item" data-gcategory="interior" data-caption="Restaurant Interior">
+          <img src="images/hero/hero-bg.png" alt="Restaurant interior" loading="lazy">
+          <div class="gallery__item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery__item" data-gcategory="food" data-caption="Lamb Shank">
+          <img src="images/food/lamb-shank.png" alt="Lamb Shank" loading="lazy">
+          <div class="gallery__item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery__item" data-gcategory="food" data-caption="Chicken Kebab">
+          <img src="images/food/chicken-kebab.png" alt="Chicken Kebab" loading="lazy">
+          <div class="gallery__item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery__item" data-gcategory="family" data-caption="Family Dining Experience">
+          <img src="images/food/beef-burger.png" alt="Family dining" loading="lazy">
+          <div class="gallery__item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery__item" data-gcategory="food" data-caption="Spareribs">
+          <img src="images/food/spareribs.png" alt="Spareribs" loading="lazy">
+          <div class="gallery__item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery__item" data-gcategory="food" data-caption="Pasta Carbonara">
+          <img src="images/food/pasta-carbonara.png" alt="Pasta Carbonara" loading="lazy">
+          <div class="gallery__item-overlay"><span>🔍</span></div>
+        </div>
+        <div class="gallery__item" data-gcategory="interior" data-caption="Cozy Atmosphere">
+          <img src="images/food/lamb-shank.png" alt="Cozy atmosphere" loading="lazy">
+          <div class="gallery__item-overlay"><span>🔍</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous">◀</button>
+    <img src="" alt="" class="lightbox__image" id="lightboxImage">
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next">▶</button>
+    <div class="lightbox__caption" id="lightboxCaption"></div>
+  </div>
+
+
+  <!-- ═══ 8. RESERVATION ═══ -->
+  <section class="section section--beige" id="reservation">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <div class="section-subtitle">Reservations</div>
+        <h2 class="section-title">Book Your Table</h2>
+        <div class="gold-line"></div>
+        <p class="section-description">Secure your spot for a memorable dining experience. We look forward to welcoming you!</p>
+      </div>
+
+      <div class="reservation__wrapper reveal reveal-up">
+        <!-- Reservation Form -->
+        <div class="reservation__form-card" style="position:relative;">
+          <h3 class="reservation__form-title">Make a Reservation</h3>
+          <p class="reservation__form-subtitle">Fill out the form below and we'll confirm your booking.</p>
+
+          <form id="reservationForm" novalidate>
+            <div class="reservation__row">
+              <div class="form-group">
+                <label class="form-label" for="resName">Full Name *</label>
+                <input type="text" id="resName" class="form-input" placeholder="Your full name" required>
+                <div class="form-error">Please enter your name</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="resPhone">Phone Number *</label>
+                <input type="tel" id="resPhone" class="form-input" placeholder="+62 xxx xxxx xxxx" required>
+                <div class="form-error">Please enter a valid phone number</div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="resEmail">Email Address</label>
+              <input type="email" id="resEmail" class="form-input" placeholder="your@email.com">
+              <div class="form-error">Please enter a valid email</div>
+            </div>
+
+            <div class="reservation__row">
+              <div class="form-group">
+                <label class="form-label" for="resDate">Date *</label>
+                <input type="date" id="resDate" class="form-input" required>
+                <div class="form-error">Please select a date</div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="resTime">Time *</label>
+                <select id="resTime" class="form-input" required>
+                  <option value="">Select time</option>
+                  <option value="11:00">11:00 AM</option>
+                  <option value="11:30">11:30 AM</option>
+                  <option value="12:00">12:00 PM</option>
+                  <option value="12:30">12:30 PM</option>
+                  <option value="13:00">1:00 PM</option>
+                  <option value="13:30">1:30 PM</option>
+                  <option value="14:00">2:00 PM</option>
+                  <option value="17:00">5:00 PM</option>
+                  <option value="17:30">5:30 PM</option>
+                  <option value="18:00">6:00 PM</option>
+                  <option value="18:30">6:30 PM</option>
+                  <option value="19:00">7:00 PM</option>
+                  <option value="19:30">7:30 PM</option>
+                  <option value="20:00">8:00 PM</option>
+                  <option value="20:30">8:30 PM</option>
+                  <option value="21:00">9:00 PM</option>
+                </select>
+                <div class="form-error">Please select a time</div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="resGuests">Number of Guests *</label>
+              <select id="resGuests" class="form-input" required>
+                <option value="">Select guests</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5">5 People</option>
+                <option value="6">6 People</option>
+                <option value="7">7 People</option>
+                <option value="8">8 People</option>
+                <option value="9">9 People</option>
+                <option value="10">10+ People</option>
+              </select>
+              <div class="form-error">Please select number of guests</div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="resNotes">Special Requests</label>
+              <textarea id="resNotes" class="form-input" placeholder="Any dietary requirements, celebrations, or special seating requests..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg" style="width:100%;" id="reserveBtn">
+              <span id="reserveBtnText">Reserve Table</span>
+              <span id="reserveBtnLoader" style="display:none;">
+                <span class="loader-spinner" style="width:20px;height:20px;border-width:2px;"></span>
+              </span>
+            </button>
+          </form>
+
+          <!-- Success Overlay -->
+          <div class="reservation__success" id="reservationSuccess">
+            <div class="reservation__success-icon">✓</div>
+            <h3 class="reservation__success-title">Reservation Confirmed!</h3>
+            <p class="reservation__success-text">We'll send a confirmation to your email shortly.</p>
+            <button class="btn btn--primary" style="margin-top:1.5rem;" onclick="document.getElementById('reservationSuccess').classList.remove('show');">Make Another Reservation</button>
+          </div>
+        </div>
+
+        <!-- Info Panel -->
+        <div class="reservation__info">
+          <h3 class="reservation__info-title">Visit Us</h3>
+
+          <div class="reservation__info-item">
+            <div class="reservation__info-icon">📍</div>
+            <div>
+              <div class="reservation__info-label">Address</div>
+              <div class="reservation__info-value">Jl. Raya Kuta, Bali, Indonesia</div>
+            </div>
+          </div>
+
+          <div class="reservation__info-item">
+            <div class="reservation__info-icon">🕐</div>
+            <div>
+              <div class="reservation__info-label">Opening Hours</div>
+              <div class="reservation__info-value">
+                Mon — Thu: 11:00 AM — 9:00 PM<br>
+                Fri — Sun: 11:00 AM — 10:00 PM
+              </div>
+            </div>
+          </div>
+
+          <div class="reservation__info-item">
+            <div class="reservation__info-icon">📞</div>
+            <div>
+              <div class="reservation__info-label">Phone</div>
+              <div class="reservation__info-value">+62 812 3456 7890</div>
+            </div>
+          </div>
+
+          <div class="reservation__info-item">
+            <div class="reservation__info-icon">✉️</div>
+            <div>
+              <div class="reservation__info-label">Email</div>
+              <div class="reservation__info-value">hello@nimokebab.com</div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/6281234567890" target="_blank" class="contact__whatsapp" style="margin-top:2rem;">
+            💬 Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ 9. CONTACT SECTION ═══ -->
+  <section class="section section--dark" id="contact">
+    <div class="container">
+      <div class="section-header reveal reveal-up">
+        <div class="section-subtitle">Contact Us</div>
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="gold-line"></div>
+      </div>
+
+      <div class="contact__grid reveal reveal-up">
+        <!-- Opening Hours -->
+        <div class="contact__info-card">
+          <div class="contact__hours-title">
+            🕐 Opening Hours
+            <span class="badge" id="statusBadge"></span>
+          </div>
+          <div class="contact__hours-list">
+            <div class="contact__hours-item">
+              <span class="contact__hours-day">Monday</span>
+              <span class="contact__hours-time">11:00 — 21:00</span>
+            </div>
+            <div class="contact__hours-item">
+              <span class="contact__hours-day">Tuesday</span>
+              <span class="contact__hours-time">11:00 — 21:00</span>
+            </div>
+            <div class="contact__hours-item">
+              <span class="contact__hours-day">Wednesday</span>
+              <span class="contact__hours-time">11:00 — 21:00</span>
+            </div>
+            <div class="contact__hours-item">
+              <span class="contact__hours-day">Thursday</span>
+              <span class="contact__hours-time">11:00 — 21:00</span>
+            </div>
+            <div class="contact__hours-item">
+              <span class="contact__hours-day">Friday</span>
+              <span class="contact__hours-time">11:00 — 22:00</span>
+            </div>
+            <div class="contact__hours-item">
+              <span class="contact__hours-day">Saturday</span>
+              <span class="contact__hours-time">11:00 — 22:00</span>
+            </div>
+            <div class="contact__hours-item" style="border-bottom:none;">
+              <span class="contact__hours-day">Sunday</span>
+              <span class="contact__hours-time">11:00 — 22:00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="contact__map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63212.48024379447!2d115.14!3d-8.72!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd2468b83e3eb61%3A0x9e05ebbb52f63f4!2sKuta%2C%20Bali!5e0!3m2!1sen!2sid!4v1"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="NiMo Kebab & Steak House Location">
+          </iframe>
+        </div>
+
+        <!-- Social & Contact -->
+        <div class="contact__social-card">
+          <div class="contact__social-title">Connect With Us</div>
+          <div class="contact__social-links">
+            <a href="#" class="contact__social-link">
+              <div class="contact__social-icon">📸</div>
+              <span>Instagram</span>
+            </a>
+            <a href="#" class="contact__social-link">
+              <div class="contact__social-icon">📘</div>
+              <span>Facebook</span>
+            </a>
+            <a href="#" class="contact__social-link">
+              <div class="contact__social-icon">🎵</div>
+              <span>TikTok</span>
+            </a>
+            <a href="#" class="contact__social-link">
+              <div class="contact__social-icon">📞</div>
+              <span>+62 812 3456 7890</span>
+            </a>
+            <a href="mailto:hello@nimokebab.com" class="contact__social-link">
+              <div class="contact__social-icon">✉️</div>
+              <span>hello@nimokebab.com</span>
+            </a>
+          </div>
+          <a href="https://wa.me/6281234567890" target="_blank" class="contact__whatsapp">
+            💬 Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ 10. FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__grid">
+          <!-- Brand -->
+          <div>
+            <div class="footer__brand-logo">Ni<span>Mo</span> Kebab & Steak</div>
+            <p class="footer__brand-text">
+              Authentic kebabs, premium halal steaks, and a family-friendly atmosphere. Come taste the difference at NiMo Kebab & Steak House in Bali.
+            </p>
+            <div class="footer__social">
+              <a href="#" class="footer__social-btn" aria-label="Instagram">📸</a>
+              <a href="#" class="footer__social-btn" aria-label="Facebook">📘</a>
+              <a href="#" class="footer__social-btn" aria-label="TikTok">🎵</a>
+              <a href="#" class="footer__social-btn" aria-label="YouTube">▶️</a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="footer__heading">Quick Links</h4>
+            <div class="footer__links">
+              <a href="#home" class="footer__link">→ Home</a>
+              <a href="#about" class="footer__link">→ About Us</a>
+              <a href="#menu" class="footer__link">→ Our Menu</a>
+              <a href="#gallery" class="footer__link">→ Gallery</a>
+              <a href="#reservation" class="footer__link">→ Reservation</a>
+              <a href="#contact" class="footer__link">→ Contact</a>
+            </div>
+          </div>
+
+          <!-- Menu Categories -->
+          <div>
+            <h4 class="footer__heading">Our Menu</h4>
+            <div class="footer__links">
+              <a href="#menu" class="footer__link">→ Signature Steaks</a>
+              <a href="#menu" class="footer__link">→ Kebabs</a>
+              <a href="#menu" class="footer__link">→ Gourmet Burgers</a>
+              <a href="#menu" class="footer__link">→ Pasta</a>
+              <a href="#menu" class="footer__link">→ Kids Menu</a>
+              <a href="#menu" class="footer__link">→ Beverages</a>
+            </div>
+          </div>
+
+          <!-- Newsletter -->
+          <div>
+            <h4 class="footer__heading">Newsletter</h4>
+            <p class="footer__newsletter-text">Subscribe to receive special offers, exclusive deals, and the latest updates from NiMo.</p>
+            <form class="footer__newsletter-form" id="newsletterForm" onsubmit="event.preventDefault(); this.reset(); alert('Thank you for subscribing!');">
+              <input type="email" class="footer__newsletter-input" placeholder="Your email address" required>
+              <button type="submit" class="footer__newsletter-btn" aria-label="Subscribe">→</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__bottom-inner">
+          <div class="footer__copyright">
+            © 2024 NiMo Kebab & Steak House. Made with <span>❤️</span> in Bali.
+          </div>
+          <div class="footer__bottom-links">
+            <a href="#" class="footer__bottom-link">Privacy Policy</a>
+            <a href="#" class="footer__bottom-link">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ BACK TO TOP ═══ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+
+  <!-- ═══ SCRIPTS ═══ -->
+  <script src="js/loader.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/reviews.js"></script>
+  <script src="js/reservation.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

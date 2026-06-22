@@ -1,0 +1,126 @@
+/* ============================================
+   NiMo Kebab & Steak House — Design Tokens
+   ============================================ */
+
+:root {
+  /* ─── Primary Colors ─── */
+  --color-dark: #1B1B1B;
+  --color-dark-rgb: 27, 27, 27;
+  --color-gold: #D4A017;
+  --color-gold-rgb: 212, 160, 23;
+  --color-white: #FFFFFF;
+  --color-white-rgb: 255, 255, 255;
+
+  /* ─── Accent Colors ─── */
+  --color-olive: #5D7A3A;
+  --color-olive-rgb: 93, 122, 58;
+  --color-beige: #F7F3EE;
+  --color-beige-rgb: 247, 243, 238;
+
+  /* ─── Extended Palette ─── */
+  --color-dark-soft: #2A2A2A;
+  --color-dark-lighter: #333333;
+  --color-dark-card: #222222;
+  --color-gold-light: #F5E6B8;
+  --color-gold-dark: #B8880F;
+  --color-gold-glow: rgba(212, 160, 23, 0.15);
+  --color-olive-light: #7A9E52;
+  --color-red: #E74C3C;
+  --color-green: #27AE60;
+  --color-text-muted: #999999;
+  --color-text-light: #CCCCCC;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-light: rgba(0, 0, 0, 0.08);
+
+  /* ─── Overlays ─── */
+  --overlay-dark: rgba(27, 27, 27, 0.75);
+  --overlay-darker: rgba(27, 27, 27, 0.88);
+  --overlay-light: rgba(27, 27, 27, 0.4);
+
+  /* ─── Glassmorphism ─── */
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-bg-light: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-blur: 16px;
+
+  /* ─── Typography ─── */
+  --font-heading: 'Playfair Display', 'Georgia', serif;
+  --font-body: 'Inter', 'Helvetica Neue', sans-serif;
+  --font-accent: 'Outfit', 'Inter', sans-serif;
+
+  /* ─── Font Sizes (Fluid) ─── */
+  --fs-display: clamp(2.5rem, 5vw + 1rem, 4.5rem);
+  --fs-h1: clamp(2rem, 4vw + 0.5rem, 3.5rem);
+  --fs-h2: clamp(1.75rem, 3vw + 0.5rem, 2.75rem);
+  --fs-h3: clamp(1.25rem, 2vw + 0.25rem, 1.75rem);
+  --fs-h4: clamp(1.1rem, 1.5vw + 0.25rem, 1.35rem);
+  --fs-body: clamp(0.95rem, 1vw + 0.1rem, 1.1rem);
+  --fs-small: clamp(0.8rem, 0.8vw + 0.1rem, 0.9rem);
+  --fs-xs: 0.75rem;
+  --fs-price: clamp(1rem, 1.2vw + 0.2rem, 1.25rem);
+
+  /* ─── Font Weights ─── */
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* ─── Line Heights ─── */
+  --lh-tight: 1.2;
+  --lh-normal: 1.6;
+  --lh-loose: 1.8;
+
+  /* ─── Spacing (8px grid) ─── */
+  --space-xs: 0.25rem;   /* 4px */
+  --space-sm: 0.5rem;    /* 8px */
+  --space-md: 1rem;      /* 16px */
+  --space-lg: 1.5rem;    /* 24px */
+  --space-xl: 2rem;      /* 32px */
+  --space-2xl: 3rem;     /* 48px */
+  --space-3xl: 4rem;     /* 64px */
+  --space-4xl: 6rem;     /* 96px */
+  --space-section: clamp(4rem, 8vw, 8rem);
+
+  /* ─── Container ─── */
+  --container-max: 1280px;
+  --container-narrow: 900px;
+  --container-padding: clamp(1rem, 4vw, 2rem);
+
+  /* ─── Border Radius ─── */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-full: 9999px;
+
+  /* ─── Shadows ─── */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.16);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.24);
+  --shadow-gold: 0 4px 24px rgba(212, 160, 23, 0.25);
+  --shadow-gold-lg: 0 8px 40px rgba(212, 160, 23, 0.3);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.1);
+  --shadow-card-hover: 0 12px 40px rgba(0, 0, 0, 0.2);
+
+  /* ─── Transitions ─── */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ─── Z-Index Scale ─── */
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-loader: 1000;
+
+  /* ─── Navbar ─── */
+  --nav-height: 80px;
+}
